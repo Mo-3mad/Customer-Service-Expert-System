@@ -1,0 +1,10 @@
+﻿Team Members.txt
+*.pdf
+*.pptx
+*.docx
+*.doc
+*.swp
+*~
+~$*
+.DS_Store
+Thumbs.db
